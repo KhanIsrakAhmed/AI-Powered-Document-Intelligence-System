@@ -84,9 +84,33 @@ def test_manual_correction_revalidates(client, make_pdf):
     assert r["total"] == fixed and r["confidence"]["total"] == 1.0
     assert "total_mismatch" not in {x["code"] for x in r["issues"]}
     assert r["review_status"] in ("corrected", "ok")
+    confirmed = client.patch(f"/api/invoices/{i['id']}",
+                             json={"supplier_name": r["supplier_name"]}).json()
+    assert confirmed["confidence"]["supplier_name"] == 1.0
     hist = client.get(f"/api/documents/{did}").json()["history"]
     assert any(h["event"] == "corrected" and h["detail"]["changes"]["total"]["new"] == fixed for h in hist)
+    assert any(h["event"] == "corrected" and "supplier_name" in h["detail"]["verified_fields"] for h in hist)
     assert client.patch(f"/api/invoices/{i['id']}", json={"invoice_date": "15/03/2024"}).status_code == 422
+
+
+def test_mark_reviewed_accepts_errors_and_normalizes_invoice_number(client, make_pdf):
+    import gen_dataset as G
+    inv = G.make_invoice(501, error="line")
+    inv["invoice_number"] = f" {inv['invoice_number']} "
+    did = upload(client, ("discounted.pdf", make_pdf([inv]), "application/pdf"))[0]["id"]
+    drain()
+    i = client.get(f"/api/documents/{did}").json()["invoices"][0]
+    assert any(issue["severity"] == "error" for issue in i["issues"])
+
+    r = client.patch(f"/api/invoices/{i['id']}", json={"mark_reviewed": True}).json()
+    assert r["invoice_number"] == inv["invoice_number"].strip()
+    assert r["data"]["invoice_number"] == inv["invoice_number"].strip()
+    assert r["review_status"] == "corrected"
+    assert any(issue["severity"] == "error" for issue in r["issues"])
+    history = client.get(f"/api/documents/{did}").json()["history"]
+    event = next(h for h in history if h["event"] == "corrected")
+    assert event["detail"]["mark_reviewed"] is True
+    assert event["detail"]["accepted_issues"]
 
 
 def test_search_keyword_semantic_and_filters(client, make_pdf):
