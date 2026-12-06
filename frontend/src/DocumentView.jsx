@@ -17,13 +17,18 @@ function Conf({ v }) {
 function InvoiceEditor({ inv, onSaved }) {
   const [form, setForm] = useState(null)
   const [items, setItems] = useState([])
+  const [touched, setTouched] = useState(new Set())
+  const [itemsTouched, setItemsTouched] = useState(false)
   const [saving, setSaving] = useState(false)
   const [err, setErr] = useState('')
   useEffect(() => {
-    setForm(Object.fromEntries(FIELDS.map(([k]) => [k, inv.data[k] ?? ''])))
+    setForm(Object.fromEntries(FIELDS.map(([k]) => [k, k === 'invoice_number' && typeof inv.data[k] === 'string'
+      ? inv.data[k].trim() : inv.data[k] ?? ''])))
     setItems((inv.data.line_items || []).map((i) => ({ ...i })))
+    setTouched(new Set())
+    setItemsTouched(false)
     setErr('')
-  }, [inv])
+  }, [inv.id])
   if (!form) return null
   const issuesFor = (k) => inv.issues.filter((i) => i.field === k || i.field?.startsWith(k + '['))
   const save = async (markReviewed) => {
@@ -31,7 +36,7 @@ function InvoiceEditor({ inv, onSaved }) {
     const body = { mark_reviewed: markReviewed }
     for (const [k] of FIELDS) {
       const v = form[k] === '' ? null : NUMERIC.has(k) ? Number(form[k]) : form[k]
-      if (v !== (inv.data[k] ?? null)) body[k] = v
+      if (touched.has(k)) body[k] = v
     }
     const cleanItems = items.map((i) => ({
       description: i.description || null,
@@ -39,11 +44,39 @@ function InvoiceEditor({ inv, onSaved }) {
       unit_price: i.unit_price === '' || i.unit_price == null ? null : Number(i.unit_price),
       amount: i.amount === '' || i.amount == null ? null : Number(i.amount),
     }))
-    if (JSON.stringify(cleanItems) !== JSON.stringify(inv.data.line_items || [])) body.line_items = cleanItems
-    try { onSaved(await api.correct(inv.id, body)) } catch (e) { setErr(e.message) }
+    if (itemsTouched || JSON.stringify(cleanItems) !== JSON.stringify(inv.data.line_items || [])) body.line_items = cleanItems
+    try {
+      const updated = await api.correct(inv.id, body)
+      setForm(Object.fromEntries(FIELDS.map(([k]) => [k, k === 'invoice_number' && typeof updated.data[k] === 'string'
+        ? updated.data[k].trim() : updated.data[k] ?? ''])))
+      setItems((updated.data.line_items || []).map((i) => ({ ...i })))
+      setTouched(new Set())
+      setItemsTouched(false)
+      onSaved(updated)
+      if (markReviewed) {
+        const accepted = updated.issues.filter((i) => i.severity === 'error')
+        if (accepted.length) {
+          setErr(`Marked reviewed with ${accepted.length} validation error(s) still present. See the issues above.`)
+        }
+      }
+    } catch (e) { setErr(e.message) }
     setSaving(false)
   }
-  const setItem = (i, k, v) => setItems(items.map((it, j) => (j === i ? { ...it, [k]: v } : it)))
+  const markReviewed = () => {
+    const errors = inv.issues.filter((i) => i.severity === 'error')
+    if (errors.length && !window.confirm(
+      `This invoice has ${errors.length} validation error(s). Mark it reviewed anyway?\n\n${errors.map((i) => i.message).join('\n')}`
+    )) return
+    save(true)
+  }
+  const setField = (k, v) => {
+    setForm({ ...form, [k]: v })
+    setTouched((prev) => new Set(prev).add(k))
+  }
+  const setItem = (i, k, v) => {
+    setItems(items.map((it, j) => (j === i ? { ...it, [k]: v } : it)))
+    setItemsTouched(true)
+  }
   const errors = inv.issues.filter((i) => i.severity === 'error')
   const warnings = inv.issues.filter((i) => i.severity !== 'error')
   return (
@@ -64,7 +97,7 @@ function InvoiceEditor({ inv, onSaved }) {
           <label key={k} className={issuesFor(k).some((i) => i.severity === 'error') ? 'bad' : ''}>
             <span>{label} <Conf v={inv.confidence[k]} /></span>
             <input value={form[k]} type={NUMERIC.has(k) ? 'number' : k === 'invoice_date' ? 'date' : 'text'}
-              step="0.01" onChange={(e) => setForm({ ...form, [k]: e.target.value })}
+              step="0.01" onChange={(e) => setField(k, e.target.value)}
               placeholder={inv.data[k] == null ? 'not found' : ''} />
           </label>
         ))}
@@ -89,12 +122,15 @@ function InvoiceEditor({ inv, onSaved }) {
           {!items.length && <tr><td colSpan={5} className="muted center">No line items</td></tr>}
         </tbody>
       </table>
-      <button className="ghost" onClick={() => setItems([...items, { description: '', quantity: '', unit_price: '', amount: '' }])}>+ Add line</button>
+      <button className="ghost" onClick={() => {
+        setItems([...items, { description: '', quantity: '', unit_price: '', amount: '' }])
+        setItemsTouched(true)
+      }}>+ Add line</button>
       {err && <div className="notice">{err}</div>}
       <div className="actions">
         <button disabled={saving} onClick={() => save(false)}>Save corrections</button>
-        <button disabled={saving} className="secondary" onClick={() => save(true)}
-          title="Accept this record (only possible when no errors remain)">Save &amp; mark reviewed</button>
+        <button disabled={saving} className="secondary" onClick={markReviewed}
+          title="Mark this invoice reviewed, including any errors you explicitly accept">Save &amp; mark reviewed</button>
       </div>
     </div>
   )
