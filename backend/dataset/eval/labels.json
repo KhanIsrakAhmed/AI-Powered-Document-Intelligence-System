@@ -1,0 +1,1686 @@
+{
+ "digital_01.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "001001",
+    "invoice_date": "2024-08-16",
+    "supplier_name": "Atlas Engineering PLC",
+    "customer_name": "Stark Industries",
+    "subtotal": 475.0,
+    "tax": 35.62,
+    "total": 510.62,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Maintenance Visit",
+      "quantity": 5.0,
+      "unit_price": 95.0,
+      "amount": 475.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "digital_02.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV1002-A",
+    "invoice_date": "2025-07-12",
+    "supplier_name": "Bengal Steel Industries",
+    "customer_name": "Soylent Foods Inc",
+    "subtotal": 9724.5,
+    "tax": 729.34,
+    "total": 10453.84,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "A4 Copy Paper (box)",
+      "quantity": 4.0,
+      "unit_price": 24.5,
+      "amount": 98.0
+     },
+     {
+      "description": "Organic Rice 25kg",
+      "quantity": 25.0,
+      "unit_price": 41.5,
+      "amount": 1037.5
+     },
+     {
+      "description": "Laser Toner Cartridge",
+      "quantity": 1.0,
+      "unit_price": 89.0,
+      "amount": 89.0
+     },
+     {
+      "description": "Network Switch 24-port",
+      "quantity": 25.0,
+      "unit_price": 340.0,
+      "amount": 8500.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "digital_03.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-01003",
+    "invoice_date": "2024-12-10",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Vandelay Imports",
+    "subtotal": 1262.0,
+    "tax": 94.65,
+    "total": 1366.65,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Maintenance Visit",
+      "quantity": 10.0,
+      "unit_price": 95.0,
+      "amount": 950.0
+     },
+     {
+      "description": "Cotton Fabric Roll",
+      "quantity": 5.0,
+      "unit_price": 62.4,
+      "amount": 312.0
+     }
+    ],
+    "expected_issues": [
+     "total_mismatch"
+    ]
+   }
+  ]
+ },
+ "digital_04.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "001004",
+    "invoice_date": "2025-01-05",
+    "supplier_name": "Atlas Engineering PLC",
+    "customer_name": "Stark Industries",
+    "subtotal": 15033.98,
+    "tax": 1503.4,
+    "total": 16537.38,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Consulting Services (hour)",
+      "quantity": 25.0,
+      "unit_price": 120.0,
+      "amount": 3000.0
+     },
+     {
+      "description": "USB-C Docking Station",
+      "quantity": 2.0,
+      "unit_price": 149.99,
+      "amount": 299.98
+     },
+     {
+      "description": "A4 Copy Paper (box)",
+      "quantity": 12.0,
+      "unit_price": 24.5,
+      "amount": 294.0
+     },
+     {
+      "description": "Maintenance Visit",
+      "quantity": 2.0,
+      "unit_price": 95.0,
+      "amount": 190.0
+     },
+     {
+      "description": "Freight Charges",
+      "quantity": 25.0,
+      "unit_price": 450.0,
+      "amount": 11250.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "digital_05.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "BIL/2024/1005",
+    "invoice_date": "2025-01-24",
+    "supplier_name": "Initech Services Inc",
+    "customer_name": "Hooli Technologies",
+    "subtotal": 152.0,
+    "tax": 7.6,
+    "total": 159.6,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Packaging Boxes (100)",
+      "quantity": 4.0,
+      "unit_price": 38.0,
+      "amount": 152.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "digital_06.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "001006",
+    "invoice_date": "2024-09-07",
+    "supplier_name": "Initech Services Inc",
+    "customer_name": "Vandelay Imports",
+    "subtotal": 437.8,
+    "tax": 87.56,
+    "total": 525.36,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "LED Panel Light",
+      "quantity": 2.0,
+      "unit_price": 28.9,
+      "amount": 77.8
+     },
+     {
+      "description": "Consulting Services (hour)",
+      "quantity": 3.0,
+      "unit_price": 120.0,
+      "amount": 360.0
+     }
+    ],
+    "expected_issues": [
+     "line_math_error"
+    ]
+   }
+  ]
+ },
+ "digital_07.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "BIL/2024/1007",
+    "invoice_date": "2025-02-14",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Meghna Foods Ltd",
+    "subtotal": 340.0,
+    "tax": 34.0,
+    "total": 374.0,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Network Switch 24-port",
+      "quantity": 1.0,
+      "unit_price": 340.0,
+      "amount": 340.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "digital_08.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "BIL/2024/1008",
+    "invoice_date": "2025-02-12",
+    "supplier_name": "Bengal Steel Industries",
+    "customer_name": null,
+    "subtotal": 5874.6,
+    "tax": 1174.92,
+    "total": 7049.52,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Freight Charges",
+      "quantity": 3.0,
+      "unit_price": 450.0,
+      "amount": 1350.0
+     },
+     {
+      "description": "Cotton Fabric Roll",
+      "quantity": 4.0,
+      "unit_price": 62.4,
+      "amount": 249.6
+     },
+     {
+      "description": "LED Panel Light",
+      "quantity": 25.0,
+      "unit_price": 28.9,
+      "amount": 722.5
+     },
+     {
+      "description": "Organic Rice 25kg",
+      "quantity": 25.0,
+      "unit_price": 41.5,
+      "amount": 1037.5
+     },
+     {
+      "description": "Office Chair Ergonomic",
+      "quantity": 5.0,
+      "unit_price": 215.0,
+      "amount": 1075.0
+     },
+     {
+      "description": "Consulting Services (hour)",
+      "quantity": 12.0,
+      "unit_price": 120.0,
+      "amount": 1440.0
+     }
+    ],
+    "expected_issues": [
+     "missing_field"
+    ]
+   }
+  ]
+ },
+ "digital_09.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV1009-A",
+    "invoice_date": "2024-06-12",
+    "supplier_name": "Pioneer Electronics Co.",
+    "customer_name": "Stark Industries",
+    "subtotal": 76.0,
+    "tax": 5.7,
+    "total": 81.7,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Packaging Boxes (100)",
+      "quantity": 2.0,
+      "unit_price": 38.0,
+      "amount": 76.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "digital_10.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "001010",
+    "invoice_date": "2025-03-21",
+    "supplier_name": "Initech Services Inc",
+    "customer_name": "Umbrella Retail Group",
+    "subtotal": 5852.5,
+    "tax": 292.62,
+    "total": 6245.12,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Software License Annual",
+      "quantity": 2.0,
+      "unit_price": 1200.0,
+      "amount": 2400.0
+     },
+     {
+      "description": "Consulting Services (hour)",
+      "quantity": 25.0,
+      "unit_price": 120.0,
+      "amount": 3000.0
+     },
+     {
+      "description": "Organic Rice 25kg",
+      "quantity": 5.0,
+      "unit_price": 41.5,
+      "amount": 207.5
+     },
+     {
+      "description": "A4 Copy Paper (box)",
+      "quantity": 10.0,
+      "unit_price": 24.5,
+      "amount": 245.0
+     }
+    ],
+    "expected_issues": [
+     "total_mismatch"
+    ]
+   }
+  ]
+ },
+ "digital_11.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "001011",
+    "invoice_date": "2024-07-22",
+    "supplier_name": "Blue River Logistics LLC",
+    "customer_name": "Wayne Enterprises",
+    "subtotal": 8225.0,
+    "tax": 1645.0,
+    "total": 9870.0,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Software License Annual",
+      "quantity": 5.0,
+      "unit_price": 1200.0,
+      "amount": 6000.0
+     },
+     {
+      "description": "Laser Toner Cartridge",
+      "quantity": 25.0,
+      "unit_price": 89.0,
+      "amount": 2225.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "digital_12.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-01012",
+    "invoice_date": "2024-09-03",
+    "supplier_name": null,
+    "customer_name": "Soylent Foods Inc",
+    "subtotal": 4978.5,
+    "tax": 248.93,
+    "total": 5227.43,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Freight Charges",
+      "quantity": 10.0,
+      "unit_price": 450.0,
+      "amount": 4500.0
+     },
+     {
+      "description": "A4 Copy Paper (box)",
+      "quantity": 5.0,
+      "unit_price": 24.5,
+      "amount": 122.5
+     },
+     {
+      "description": "Laser Toner Cartridge",
+      "quantity": 4.0,
+      "unit_price": 89.0,
+      "amount": 356.0
+     }
+    ],
+    "expected_issues": [
+     "missing_field"
+    ]
+   }
+  ]
+ },
+ "digital_resent_copy.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "001001",
+    "invoice_date": "2024-08-16",
+    "supplier_name": "Atlas Engineering PLC",
+    "customer_name": "Stark Industries",
+    "subtotal": 475.0,
+    "tax": 35.62,
+    "total": 510.62,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Maintenance Visit",
+      "quantity": 5.0,
+      "unit_price": 95.0,
+      "amount": 475.0
+     }
+    ],
+    "expected_issues": [
+     "duplicate_invoice"
+    ]
+   }
+  ]
+ },
+ "batch_10_invoices.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "BIL/2024/1013",
+    "invoice_date": "2024-07-24",
+    "supplier_name": "Contoso Pharma GmbH",
+    "customer_name": "Hooli Technologies",
+    "subtotal": 6240.0,
+    "tax": 1248.0,
+    "total": 7488.0,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Consulting Services (hour)",
+      "quantity": 12.0,
+      "unit_price": 120.0,
+      "amount": 1440.0
+     },
+     {
+      "description": "Software License Annual",
+      "quantity": 4.0,
+      "unit_price": 1200.0,
+      "amount": 4800.0
+     }
+    ],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "INV-01014",
+    "invoice_date": "2024-03-13",
+    "supplier_name": "Bengal Steel Industries",
+    "customer_name": "Stark Industries",
+    "subtotal": 13840.96,
+    "tax": 692.05,
+    "total": 14533.01,
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Freight Charges",
+      "quantity": 10.0,
+      "unit_price": 450.0,
+      "amount": 4500.0
+     },
+     {
+      "description": "Laser Toner Cartridge",
+      "quantity": 1.0,
+      "unit_price": 89.0,
+      "amount": 89.0
+     },
+     {
+      "description": "Network Switch 24-port",
+      "quantity": 25.0,
+      "unit_price": 340.0,
+      "amount": 8500.0
+     },
+     {
+      "description": "USB-C Docking Station",
+      "quantity": 4.0,
+      "unit_price": 149.99,
+      "amount": 599.96
+     },
+     {
+      "description": "Packaging Boxes (100)",
+      "quantity": 4.0,
+      "unit_price": 38.0,
+      "amount": 152.0
+     }
+    ],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "INV1015-A",
+    "invoice_date": "2024-05-15",
+    "supplier_name": "Bengal Steel Industries",
+    "customer_name": "Soylent Foods Inc",
+    "subtotal": 25805.0,
+    "tax": 5161.0,
+    "total": 30966.0,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Laser Toner Cartridge",
+      "quantity": 5.0,
+      "unit_price": 89.0,
+      "amount": 445.0
+     },
+     {
+      "description": "Software License Annual",
+      "quantity": 20.0,
+      "unit_price": 1200.0,
+      "amount": 24000.0
+     },
+     {
+      "description": "Network Switch 24-port",
+      "quantity": 4.0,
+      "unit_price": 340.0,
+      "amount": 1360.0
+     }
+    ],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "INV1016-A",
+    "invoice_date": "2025-02-24",
+    "supplier_name": "Atlas Engineering PLC",
+    "customer_name": "Umbrella Retail Group",
+    "subtotal": 1483.0,
+    "tax": 222.45,
+    "total": 1705.45,
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Laser Toner Cartridge",
+      "quantity": 12.0,
+      "unit_price": 89.0,
+      "amount": 1068.0
+     },
+     {
+      "description": "Organic Rice 25kg",
+      "quantity": 10.0,
+      "unit_price": 41.5,
+      "amount": 415.0
+     }
+    ],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "001017",
+    "invoice_date": "2024-09-11",
+    "supplier_name": "Bengal Steel Industries",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 624.0,
+    "tax": 31.2,
+    "total": 655.2,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Cotton Fabric Roll",
+      "quantity": 10.0,
+      "unit_price": 62.4,
+      "amount": 624.0
+     }
+    ],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "INV1018-A",
+    "invoice_date": "2024-03-18",
+    "supplier_name": "Sunrise Textiles Pvt Ltd",
+    "customer_name": "Stark Industries",
+    "subtotal": 4612.0,
+    "tax": 345.9,
+    "total": 4957.9,
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Cotton Fabric Roll",
+      "quantity": 5.0,
+      "unit_price": 62.4,
+      "amount": 312.0
+     },
+     {
+      "description": "Office Chair Ergonomic",
+      "quantity": 20.0,
+      "unit_price": 215.0,
+      "amount": 4300.0
+     }
+    ],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "INV-01019",
+    "invoice_date": "2025-01-23",
+    "supplier_name": "Contoso Pharma GmbH",
+    "customer_name": "Padma Construction",
+    "subtotal": 20301.0,
+    "tax": 1522.58,
+    "total": 21823.58,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Software License Annual",
+      "quantity": 12.0,
+      "unit_price": 1200.0,
+      "amount": 14400.0
+     },
+     {
+      "description": "Packaging Boxes (100)",
+      "quantity": 20.0,
+      "unit_price": 38.0,
+      "amount": 760.0
+     },
+     {
+      "description": "A4 Copy Paper (box)",
+      "quantity": 20.0,
+      "unit_price": 24.5,
+      "amount": 490.0
+     },
+     {
+      "description": "Laser Toner Cartridge",
+      "quantity": 4.0,
+      "unit_price": 89.0,
+      "amount": 356.0
+     },
+     {
+      "description": "Network Switch 24-port",
+      "quantity": 12.0,
+      "unit_price": 340.0,
+      "amount": 4080.0
+     },
+     {
+      "description": "Office Chair Ergonomic",
+      "quantity": 1.0,
+      "unit_price": 215.0,
+      "amount": 215.0
+     }
+    ],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "001020",
+    "invoice_date": "2024-10-30",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Tyrell Corporation",
+    "subtotal": 3574.0,
+    "tax": 268.05,
+    "total": 3842.05,
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Cotton Fabric Roll",
+      "quantity": 25.0,
+      "unit_price": 62.4,
+      "amount": 1560.0
+     },
+     {
+      "description": "Maintenance Visit",
+      "quantity": 20.0,
+      "unit_price": 95.0,
+      "amount": 1900.0
+     },
+     {
+      "description": "Packaging Boxes (100)",
+      "quantity": 3.0,
+      "unit_price": 38.0,
+      "amount": 114.0
+     }
+    ],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "INV1021-A",
+    "invoice_date": "2024-02-21",
+    "supplier_name": "Sunrise Textiles Pvt Ltd",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 950.0,
+    "tax": 47.5,
+    "total": 997.5,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Maintenance Visit",
+      "quantity": 10.0,
+      "unit_price": 95.0,
+      "amount": 950.0
+     }
+    ],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "INV-01022",
+    "invoice_date": "2024-03-11",
+    "supplier_name": "Green Leaf Organics",
+    "customer_name": "Meghna Foods Ltd",
+    "subtotal": 2400.0,
+    "tax": 180.0,
+    "total": 2580.0,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Software License Annual",
+      "quantity": 2.0,
+      "unit_price": 1200.0,
+      "amount": 2400.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "scanned_01.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "001023",
+    "invoice_date": "2025-07-04",
+    "supplier_name": "Sunrise Textiles Pvt Ltd",
+    "customer_name": "Padma Construction",
+    "subtotal": 3219.3,
+    "tax": 160.97,
+    "total": 3380.27,
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Organic Rice 25kg",
+      "quantity": 1.0,
+      "unit_price": 41.5,
+      "amount": 41.5
+     },
+     {
+      "description": "USB-C Docking Station",
+      "quantity": 20.0,
+      "unit_price": 149.99,
+      "amount": 2999.8
+     },
+     {
+      "description": "Laser Toner Cartridge",
+      "quantity": 2.0,
+      "unit_price": 89.0,
+      "amount": 178.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ],
+  "quality": "degradation 0.0"
+ },
+ "scanned_02.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "BIL/2024/1024",
+    "invoice_date": "2025-07-21",
+    "supplier_name": "Green Leaf Organics",
+    "customer_name": "Stark Industries",
+    "subtotal": 13525.0,
+    "tax": null,
+    "total": 13525.0,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Office Chair Ergonomic",
+      "quantity": 5.0,
+      "unit_price": 215.0,
+      "amount": 1075.0
+     },
+     {
+      "description": "Freight Charges",
+      "quantity": 25.0,
+      "unit_price": 450.0,
+      "amount": 11250.0
+     },
+     {
+      "description": "Software License Annual",
+      "quantity": 1.0,
+      "unit_price": 1200.0,
+      "amount": 1200.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ],
+  "quality": "degradation 0.2"
+ },
+ "scanned_03.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV1025-A",
+    "invoice_date": "2024-09-27",
+    "supplier_name": "Dhaka Office Solutions",
+    "customer_name": "Umbrella Retail Group",
+    "subtotal": 895.0,
+    "tax": 67.12,
+    "total": 962.12,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Consulting Services (hour)",
+      "quantity": 4.0,
+      "unit_price": 120.0,
+      "amount": 480.0
+     },
+     {
+      "description": "Organic Rice 25kg",
+      "quantity": 10.0,
+      "unit_price": 41.5,
+      "amount": 415.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ],
+  "quality": "degradation 0.4"
+ },
+ "scanned_04.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-01026",
+    "invoice_date": "2025-03-13",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Stark Industries",
+    "subtotal": 1972.95,
+    "tax": 394.59,
+    "total": 2367.54,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "USB-C Docking Station",
+      "quantity": 5.0,
+      "unit_price": 149.99,
+      "amount": 749.95
+     },
+     {
+      "description": "Office Chair Ergonomic",
+      "quantity": 3.0,
+      "unit_price": 215.0,
+      "amount": 645.0
+     },
+     {
+      "description": "LED Panel Light",
+      "quantity": 20.0,
+      "unit_price": 28.9,
+      "amount": 578.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ],
+  "quality": "degradation 0.6"
+ },
+ "scanned_05.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "BIL/2024/1027",
+    "invoice_date": "2024-04-15",
+    "supplier_name": "Sunrise Textiles Pvt Ltd",
+    "customer_name": "Vandelay Imports",
+    "subtotal": 3205.4,
+    "tax": null,
+    "total": 3205.4,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Office Chair Ergonomic",
+      "quantity": 10.0,
+      "unit_price": 215.0,
+      "amount": 2150.0
+     },
+     {
+      "description": "Cotton Fabric Roll",
+      "quantity": 1.0,
+      "unit_price": 62.4,
+      "amount": 62.4
+     },
+     {
+      "description": "Organic Rice 25kg",
+      "quantity": 10.0,
+      "unit_price": 41.5,
+      "amount": 415.0
+     },
+     {
+      "description": "A4 Copy Paper (box)",
+      "quantity": 4.0,
+      "unit_price": 24.5,
+      "amount": 98.0
+     },
+     {
+      "description": "Consulting Services (hour)",
+      "quantity": 4.0,
+      "unit_price": 120.0,
+      "amount": 480.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ],
+  "quality": "degradation 0.8"
+ },
+ "scanned_06.pdf": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV1028-A",
+    "invoice_date": "2024-12-06",
+    "supplier_name": "Green Leaf Organics",
+    "customer_name": "Meghna Foods Ltd",
+    "subtotal": 228.7,
+    "tax": null,
+    "total": 228.7,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Organic Rice 25kg",
+      "quantity": 1.0,
+      "unit_price": 41.5,
+      "amount": 41.5
+     },
+     {
+      "description": "Cotton Fabric Roll",
+      "quantity": 3.0,
+      "unit_price": 62.4,
+      "amount": 187.2
+     }
+    ],
+    "expected_issues": []
+   }
+  ],
+  "quality": "degradation 1.0"
+ },
+ "photo_01.png": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV1029-A",
+    "invoice_date": "2024-07-23",
+    "supplier_name": "Blue River Logistics LLC",
+    "customer_name": "Padma Construction",
+    "subtotal": 760.0,
+    "tax": 57.0,
+    "total": 817.0,
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Packaging Boxes (100)",
+      "quantity": 20.0,
+      "unit_price": 38.0,
+      "amount": 760.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "photo_02.png": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "BIL/2024/1030",
+    "invoice_date": "2025-07-03",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Stark Industries",
+    "subtotal": 3205.0,
+    "tax": 480.75,
+    "total": 3685.75,
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Consulting Services (hour)",
+      "quantity": 5.0,
+      "unit_price": 120.0,
+      "amount": 600.0
+     },
+     {
+      "description": "Packaging Boxes (100)",
+      "quantity": 10.0,
+      "unit_price": 38.0,
+      "amount": 380.0
+     },
+     {
+      "description": "Laser Toner Cartridge",
+      "quantity": 25.0,
+      "unit_price": 89.0,
+      "amount": 2225.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "photo_03.png": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV1031-A",
+    "invoice_date": "2024-11-17",
+    "supplier_name": "Pioneer Electronics Co.",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 38.4,
+    "tax": 3.84,
+    "total": 42.24,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Paracetamol 500mg (pack)",
+      "quantity": 12.0,
+      "unit_price": 3.2,
+      "amount": 38.4
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "photo_04.png": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "001032",
+    "invoice_date": "2025-06-16",
+    "supplier_name": "Blue River Logistics LLC",
+    "customer_name": "Vandelay Imports",
+    "subtotal": 1140.0,
+    "tax": 57.0,
+    "total": 1197.0,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Maintenance Visit",
+      "quantity": 12.0,
+      "unit_price": 95.0,
+      "amount": 1140.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "lowq_01.jpg": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "001033",
+    "invoice_date": "2025-01-23",
+    "supplier_name": "Pioneer Electronics Co.",
+    "customer_name": "Tyrell Corporation",
+    "subtotal": 3372.58,
+    "tax": null,
+    "total": 3372.58,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Consulting Services (hour)",
+      "quantity": 5.0,
+      "unit_price": 120.0,
+      "amount": 600.0
+     },
+     {
+      "description": "LED Panel Light",
+      "quantity": 25.0,
+      "unit_price": 28.9,
+      "amount": 722.5
+     },
+     {
+      "description": "Cotton Fabric Roll",
+      "quantity": 3.0,
+      "unit_price": 62.4,
+      "amount": 187.2
+     },
+     {
+      "description": "Steel Rod 12mm",
+      "quantity": 4.0,
+      "unit_price": 15.75,
+      "amount": 63.0
+     },
+     {
+      "description": "USB-C Docking Station",
+      "quantity": 12.0,
+      "unit_price": 149.99,
+      "amount": 1799.88
+     }
+    ],
+    "expected_issues": []
+   }
+  ],
+  "quality": "low (110dpi, jpeg q35, blur, noise)"
+ },
+ "lowq_02.jpg": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV1034-A",
+    "invoice_date": "2024-08-06",
+    "supplier_name": "Atlas Engineering PLC",
+    "customer_name": "Wayne Enterprises",
+    "subtotal": 7647.8,
+    "tax": 1147.17,
+    "total": 8794.97,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Network Switch 24-port",
+      "quantity": 10.0,
+      "unit_price": 340.0,
+      "amount": 3400.0
+     },
+     {
+      "description": "Cotton Fabric Roll",
+      "quantity": 20.0,
+      "unit_price": 62.4,
+      "amount": 1248.0
+     },
+     {
+      "description": "USB-C Docking Station",
+      "quantity": 20.0,
+      "unit_price": 149.99,
+      "amount": 2999.8
+     }
+    ],
+    "expected_issues": []
+   }
+  ],
+  "quality": "low (110dpi, jpeg q35, blur, noise)"
+ },
+ "lowq_03.jpg": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-01035",
+    "invoice_date": "2024-01-26",
+    "supplier_name": "Bengal Steel Industries",
+    "customer_name": "Soylent Foods Inc",
+    "subtotal": 595.6,
+    "tax": 44.67,
+    "total": 640.27,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "LED Panel Light",
+      "quantity": 4.0,
+      "unit_price": 28.9,
+      "amount": 115.6
+     },
+     {
+      "description": "Consulting Services (hour)",
+      "quantity": 4.0,
+      "unit_price": 120.0,
+      "amount": 480.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ],
+  "quality": "low (110dpi, jpeg q35, blur, noise)"
+ },
+ "lowq_04.jpg": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "001036",
+    "invoice_date": "2024-02-21",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Soylent Foods Inc",
+    "subtotal": 12166.8,
+    "tax": 1825.02,
+    "total": 13991.82,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Maintenance Visit",
+      "quantity": 1.0,
+      "unit_price": 95.0,
+      "amount": 95.0
+     },
+     {
+      "description": "Cotton Fabric Roll",
+      "quantity": 2.0,
+      "unit_price": 62.4,
+      "amount": 124.8
+     },
+     {
+      "description": "Freight Charges",
+      "quantity": 12.0,
+      "unit_price": 450.0,
+      "amount": 5400.0
+     },
+     {
+      "description": "Packaging Boxes (100)",
+      "quantity": 4.0,
+      "unit_price": 38.0,
+      "amount": 152.0
+     },
+     {
+      "description": "Network Switch 24-port",
+      "quantity": 3.0,
+      "unit_price": 340.0,
+      "amount": 1020.0
+     },
+     {
+      "description": "Office Chair Ergonomic",
+      "quantity": 25.0,
+      "unit_price": 215.0,
+      "amount": 5375.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ],
+  "quality": "low (110dpi, jpeg q35, blur, noise)"
+ },
+ "scan_2pages.tiff": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV1037-A",
+    "invoice_date": "2024-06-11",
+    "supplier_name": "Initech Services Inc",
+    "customer_name": "Padma Construction",
+    "subtotal": 9229.75,
+    "tax": 1384.46,
+    "total": 10614.21,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "USB-C Docking Station",
+      "quantity": 25.0,
+      "unit_price": 149.99,
+      "amount": 3749.75
+     },
+     {
+      "description": "Freight Charges",
+      "quantity": 12.0,
+      "unit_price": 450.0,
+      "amount": 5400.0
+     },
+     {
+      "description": "Paracetamol 500mg (pack)",
+      "quantity": 25.0,
+      "unit_price": 3.2,
+      "amount": 80.0
+     }
+    ],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "INV-01038",
+    "invoice_date": "2024-11-23",
+    "supplier_name": "Globex Corporation",
+    "customer_name": "Wayne Enterprises",
+    "subtotal": 13175.8,
+    "tax": 1317.58,
+    "total": 14493.38,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Consulting Services (hour)",
+      "quantity": 5.0,
+      "unit_price": 120.0,
+      "amount": 600.0
+     },
+     {
+      "description": "USB-C Docking Station",
+      "quantity": 20.0,
+      "unit_price": 149.99,
+      "amount": 2999.8
+     },
+     {
+      "description": "Packaging Boxes (100)",
+      "quantity": 2.0,
+      "unit_price": 38.0,
+      "amount": 76.0
+     },
+     {
+      "description": "Software License Annual",
+      "quantity": 5.0,
+      "unit_price": 1200.0,
+      "amount": 6000.0
+     },
+     {
+      "description": "Freight Charges",
+      "quantity": 4.0,
+      "unit_price": 450.0,
+      "amount": 1800.0
+     },
+     {
+      "description": "Network Switch 24-port",
+      "quantity": 5.0,
+      "unit_price": 340.0,
+      "amount": 1700.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "erp_export.xlsx": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV1039-A",
+    "invoice_date": "2024-11-01",
+    "supplier_name": "Contoso Pharma GmbH",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 5502.49,
+    "tax": 550.25,
+    "total": 6052.74,
+    "currency": "BDT",
+    "line_items": [],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "001040",
+    "invoice_date": "2025-02-18",
+    "supplier_name": "Initech Services Inc",
+    "customer_name": "Wayne Enterprises",
+    "subtotal": 9404.0,
+    "tax": null,
+    "total": 9404.0,
+    "currency": "USD",
+    "line_items": [],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "BIL/2024/1041",
+    "invoice_date": "2024-02-21",
+    "supplier_name": "Contoso Pharma GmbH",
+    "customer_name": "Hooli Technologies",
+    "subtotal": 1215.67,
+    "tax": 91.18,
+    "total": 1306.85,
+    "currency": "USD",
+    "line_items": [],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "INV1002-A",
+    "invoice_date": "2025-07-12",
+    "supplier_name": "Bengal Steel Industries",
+    "customer_name": "Soylent Foods Inc",
+    "subtotal": 9724.5,
+    "tax": 729.34,
+    "total": 10453.84,
+    "currency": "USD",
+    "line_items": [],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "001004",
+    "invoice_date": "2025-01-05",
+    "supplier_name": "Atlas Engineering PLC",
+    "customer_name": "Stark Industries",
+    "subtotal": 15033.98,
+    "tax": 1503.4,
+    "total": 16537.38,
+    "currency": "GBP",
+    "line_items": [],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "BIL/2024/1013",
+    "invoice_date": "2024-07-24",
+    "supplier_name": "Contoso Pharma GmbH",
+    "customer_name": "Hooli Technologies",
+    "subtotal": 6240.0,
+    "tax": 1248.0,
+    "total": 7488.0,
+    "currency": "USD",
+    "line_items": [],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "BIL/2024/1005",
+    "invoice_date": "2025-01-24",
+    "supplier_name": "Initech Services Inc",
+    "customer_name": "Hooli Technologies",
+    "subtotal": 152.0,
+    "tax": 7.6,
+    "total": 258.6,
+    "currency": "GBP",
+    "line_items": [],
+    "expected_issues": [
+     "total_mismatch"
+    ]
+   },
+   {
+    "invoice_number": "INV-01042",
+    "invoice_date": "2024-01-20",
+    "supplier_name": "Blue River Logistics LLC",
+    "customer_name": "Meghna Foods Ltd",
+    "subtotal": 1451.5,
+    "tax": 217.72,
+    "total": 1669.22,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Steel Rod 12mm",
+      "quantity": 5.0,
+      "unit_price": 15.75,
+      "amount": 78.75
+     },
+     {
+      "description": "Organic Rice 25kg",
+      "quantity": 12.0,
+      "unit_price": 41.5,
+      "amount": 498.0
+     },
+     {
+      "description": "USB-C Docking Station",
+      "quantity": 5.0,
+      "unit_price": 149.99,
+      "amount": 749.95
+     },
+     {
+      "description": "Cotton Fabric Roll",
+      "quantity": 2.0,
+      "unit_price": 62.4,
+      "amount": 124.8
+     }
+    ],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "BIL/2024/1043",
+    "invoice_date": "2024-09-19",
+    "supplier_name": "Globex Corporation",
+    "customer_name": "Tyrell Corporation",
+    "subtotal": 7939.96,
+    "tax": 1190.99,
+    "total": 9130.95,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "A4 Copy Paper (box)",
+      "quantity": 3.0,
+      "unit_price": 24.5,
+      "amount": 73.5
+     },
+     {
+      "description": "USB-C Docking Station",
+      "quantity": 4.0,
+      "unit_price": 149.99,
+      "amount": 599.96
+     },
+     {
+      "description": "Organic Rice 25kg",
+      "quantity": 3.0,
+      "unit_price": 41.5,
+      "amount": 124.5
+     },
+     {
+      "description": "Network Switch 24-port",
+      "quantity": 20.0,
+      "unit_price": 340.0,
+      "amount": 6800.0
+     },
+     {
+      "description": "Maintenance Visit",
+      "quantity": 2.0,
+      "unit_price": 95.0,
+      "amount": 190.0
+     },
+     {
+      "description": "Packaging Boxes (100)",
+      "quantity": 4.0,
+      "unit_price": 38.0,
+      "amount": 152.0
+     }
+    ],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "INV-01044",
+    "invoice_date": "2024-09-05",
+    "supplier_name": "Atlas Engineering PLC",
+    "customer_name": "Padma Construction",
+    "subtotal": 5475.88,
+    "tax": 1095.18,
+    "total": 6571.06,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Maintenance Visit",
+      "quantity": 1.0,
+      "unit_price": 95.0,
+      "amount": 95.0
+     },
+     {
+      "description": "Laser Toner Cartridge",
+      "quantity": 5.0,
+      "unit_price": 89.0,
+      "amount": 445.0
+     },
+     {
+      "description": "USB-C Docking Station",
+      "quantity": 12.0,
+      "unit_price": 149.99,
+      "amount": 1799.88
+     },
+     {
+      "description": "Office Chair Ergonomic",
+      "quantity": 12.0,
+      "unit_price": 215.0,
+      "amount": 2580.0
+     },
+     {
+      "description": "Consulting Services (hour)",
+      "quantity": 4.0,
+      "unit_price": 120.0,
+      "amount": 480.0
+     },
+     {
+      "description": "Packaging Boxes (100)",
+      "quantity": 2.0,
+      "unit_price": 38.0,
+      "amount": 76.0
+     }
+    ],
+    "expected_issues": []
+   }
+  ]
+ },
+ "legacy_ledger.xls": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV1045-A",
+    "invoice_date": "2025-06-29",
+    "supplier_name": "Green Leaf Organics",
+    "customer_name": "Hooli Technologies",
+    "subtotal": 149.99,
+    "tax": 15.0,
+    "total": 164.99,
+    "currency": "USD",
+    "line_items": [],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "BIL/2024/1046",
+    "invoice_date": "2024-06-29",
+    "supplier_name": "Pioneer Electronics Co.",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 3089.8,
+    "tax": 463.47,
+    "total": 3553.27,
+    "currency": "USD",
+    "line_items": [],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "001047",
+    "invoice_date": "2025-04-06",
+    "supplier_name": "Initech Services Inc",
+    "customer_name": "Tyrell Corporation",
+    "subtotal": 1078.4,
+    "tax": 107.84,
+    "total": 1186.24,
+    "currency": "BDT",
+    "line_items": [],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "INV-01048",
+    "invoice_date": "2024-10-09",
+    "supplier_name": "Sunrise Textiles Pvt Ltd",
+    "customer_name": "Meghna Foods Ltd",
+    "subtotal": 5261.0,
+    "tax": 1052.2,
+    "total": 6313.2,
+    "currency": "USD",
+    "line_items": [],
+    "expected_issues": []
+   }
+  ]
+ },
+ "payables.csv": {
+  "expect_fail": false,
+  "invoices": [
+   {
+    "invoice_number": "INV1049-A",
+    "invoice_date": "2025-05-02",
+    "supplier_name": "Initech Services Inc",
+    "customer_name": "Umbrella Retail Group",
+    "subtotal": 3460.0,
+    "tax": 259.5,
+    "total": 3719.5,
+    "currency": "USD",
+    "line_items": [],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "BIL/2024/1050",
+    "invoice_date": "2025-07-20",
+    "supplier_name": "Contoso Pharma GmbH",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 2622.0,
+    "tax": 393.3,
+    "total": 3015.3,
+    "currency": "USD",
+    "line_items": [],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "BIL/2024/1051",
+    "invoice_date": "2024-07-16",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Cyberdyne Systems",
+    "subtotal": 3205.0,
+    "tax": 160.25,
+    "total": 3375.25,
+    "currency": "GBP",
+    "line_items": [],
+    "expected_issues": [
+     "total_mismatch"
+    ]
+   },
+   {
+    "invoice_number": "BIL/2024/1052",
+    "invoice_date": "2025-06-21",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Meghna Foods Ltd",
+    "subtotal": 7275.0,
+    "tax": null,
+    "total": 7275.0,
+    "currency": "EUR",
+    "line_items": [],
+    "expected_issues": []
+   },
+   {
+    "invoice_number": "001053",
+    "invoice_date": "2025-06-30",
+    "supplier_name": "Dhaka Office Solutions",
+    "customer_name": "Umbrella Retail Group",
+    "subtotal": 293.75,
+    "tax": null,
+    "total": 293.75,
+    "currency": "GBP",
+    "line_items": [],
+    "expected_issues": []
+   }
+  ]
+ },
+ "corrupt_truncated.pdf": {
+  "expect_fail": true,
+  "invoices": []
+ },
+ "corrupt_random.png": {
+  "expect_fail": true,
+  "invoices": []
+ },
+ "fake_pdf.pdf": {
+  "expect_fail": true,
+  "invoices": []
+ },
+ "corrupt_sheet.xlsx": {
+  "expect_fail": true,
+  "invoices": []
+ }
+}

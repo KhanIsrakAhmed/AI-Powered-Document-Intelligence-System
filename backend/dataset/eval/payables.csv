@@ -1,0 +1,6 @@
+invoice_number,invoice_date,supplier_name,customer_name,subtotal,tax,total,currency
+INV1049-A,2025-05-02,Initech Services Inc,Umbrella Retail Group,3460.0,259.5,3719.5,USD
+BIL/2024/1050,2025-07-20,Contoso Pharma GmbH,Cyberdyne Systems,2622.0,393.3,3015.3,USD
+BIL/2024/1051,2024-07-16,Northwind Traders,Cyberdyne Systems,3205.0,160.25,3375.25,GBP
+BIL/2024/1052,2025-06-21,Northwind Traders,Meghna Foods Ltd,7275.0,,7275.0,EUR
+001053,2025-06-30,Dhaka Office Solutions,Umbrella Retail Group,293.75,,293.75,GBP
