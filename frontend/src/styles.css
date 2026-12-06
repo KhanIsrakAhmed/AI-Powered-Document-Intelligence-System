@@ -68,6 +68,7 @@ a { color: var(--accent); }
 .conf-hi { background: #e3f5ea; color: var(--ok); }
 .conf-mid { background: #fff3dc; color: var(--warn); }
 .conf-lo { background: #fde8e8; color: var(--bad); }
+.manual-edit { color: var(--ok); font-size: 11px; font-weight: 500; }
 .items input { width: 100%; border-color: transparent; }
 .items input:hover, .items input:focus { border-color: var(--line); }
 .items td { padding: 2px 4px; }
