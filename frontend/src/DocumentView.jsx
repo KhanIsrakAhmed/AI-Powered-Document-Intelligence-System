@@ -96,7 +96,7 @@ function InvoiceEditor({ inv, onSaved }) {
         {FIELDS.map(([k, label]) => (
           <label key={k} className={issuesFor(k).some((i) => i.severity === 'error') ? 'bad' : ''}>
             <span>{label} <Conf v={touched.has(k) ? 1 : inv.confidence[k]} /></span>
-            {touched.has(k) && <span className="manual-edit" role="status">Manually edited; 100% confidence after save.</span>}
+            {touched.has(k) && <span className="manual-edit" role="status">Manually edited</span>}
             <input value={form[k]} type={NUMERIC.has(k) ? 'number' : k === 'invoice_date' ? 'date' : 'text'}
               step="0.01" onChange={(e) => setField(k, e.target.value)}
               placeholder={inv.data[k] == null ? 'not found' : ''} />
@@ -104,7 +104,7 @@ function InvoiceEditor({ inv, onSaved }) {
         ))}
       </div>
       <h4>Line items <Conf v={itemsTouched ? 1 : inv.confidence.line_items} />
-        {itemsTouched && <span className="manual-edit">Manually edited; 100% confidence after save.</span>}</h4>
+        {itemsTouched && <span className="manual-edit">Manually edited</span>}</h4>
       <table className="grid items">
         <thead><tr><th>Description</th><th className="num">Qty</th><th className="num">Unit price</th>
           <th className="num">Amount</th><th /></tr></thead>
