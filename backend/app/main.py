@@ -247,6 +247,8 @@ def correct_invoice(inv_id: str, body: Correction):
     data, conf = json.loads(r["data_json"]), json.loads(r["confidence_json"])
     changes = body.model_dump(exclude_unset=True)
     mark, note = changes.pop("mark_reviewed", False), changes.pop("note", None)
+    if isinstance(changes.get("invoice_number"), str):
+        changes["invoice_number"] = changes["invoice_number"].strip() or None
     if "invoice_date" in changes and changes["invoice_date"]:
         from datetime import date
         try:
@@ -262,12 +264,15 @@ def correct_invoice(inv_id: str, body: Correction):
         if data.get(k) != v:
             diff[k] = {"old": data.get(k), "new": v}
             data[k] = v
-            conf[k] = 1.0                 # human-verified
+        conf[k] = 1.0                     # explicitly submitted fields were human-verified
+    if isinstance(data.get("invoice_number"), str):
+        data["invoice_number"] = data["invoice_number"].strip() or None
     with db.tx() as c:
         dups = find_duplicates(c, data, inv_id, r["document_id"], r["file_type"])
         issues = validate(data, conf, dups)
         status = review_status(issues, conf)
-        if mark and not any(i["severity"] == "error" for i in issues):
+        accepted_issues = [i for i in issues if i["severity"] == "error"] if mark else []
+        if mark:
             status = "corrected"
         elif diff and status == "ok":
             status = "corrected"
@@ -275,7 +280,9 @@ def correct_invoice(inv_id: str, body: Correction):
         vec = search.embed([search.embed_text(text)])[0] if diff else None
         save_invoice(c, inv_id, r["document_id"], r["source_ref"], data, conf, r["extractor"], status, issues,
                      vec, text)
-        db.log(c, r["document_id"], "corrected", {"changes": diff, "note": note, "status": status},
+        db.log(c, r["document_id"], "corrected", {"changes": diff, "note": note, "status": status,
+                                                    "verified_fields": list(changes),
+                                                    "mark_reviewed": mark, "accepted_issues": accepted_issues},
                invoice_id=inv_id)
     search.invalidate()
     return get_invoice(inv_id)
