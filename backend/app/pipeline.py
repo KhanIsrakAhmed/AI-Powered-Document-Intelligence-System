@@ -109,6 +109,8 @@ def process_document(doc_id):
 
 
 def save_invoice(c, inv_id, doc_id, ref, data, conf, extractor, status, issues, vec, stext, new=False):
+    if isinstance(data.get("invoice_number"), str):
+        data["invoice_number"] = data["invoice_number"].strip() or None
     cols = dict(invoice_key=norm_invoice_number(data.get("invoice_number")),
                 invoice_number=data.get("invoice_number"), invoice_date=data.get("invoice_date"),
                 supplier_name=data.get("supplier_name"), customer_name=data.get("customer_name"),
